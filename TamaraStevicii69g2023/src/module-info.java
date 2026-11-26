@@ -6,4 +6,5 @@
  *
  */
 module TamaraStevicii69g2023 {
+	requires java.desktop;
 }
