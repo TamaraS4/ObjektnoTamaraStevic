@@ -48,5 +48,9 @@ System.out.println(l1.getStartPoint().getX());
 //startPoint: (100,0)
 System.out.println("Duzina linije l1 je" + l1.lenght());
 
+
+//vezba 8
+  // Moveable m= 
+
 	}
 	}
