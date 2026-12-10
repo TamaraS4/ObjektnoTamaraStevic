@@ -2,6 +2,7 @@ package geometry;
 
 import java.awt.Color;
 import java.awt.Graphics;
+import java.util.ArrayList;
 
 import javax.swing.JFrame;
 import javax.swing.JPanel;
@@ -18,9 +19,10 @@ public class TestDrawing extends JPanel {
 		frame.setVisible(true);
 
 	}
+	
 
 	public void paint (Graphics g) {
-		g.setColor(Color.blue);
+		/*g.setColor(Color.blue);
 		
 		Point p= new Point (300,300);
 		p.draw(g);
@@ -49,9 +51,36 @@ public class TestDrawing extends JPanel {
 		g.setColor(Color.cyan);
 		c1.moveTo(500, 300);
 		c1.draw(g);
+		*/
 		
+		ArrayList<Shape> shapes = new ArrayList<Shape>(); 
+		shapes.add(new Point(100,100));
+		shapes.add(new Line (new Point (150,150), new Point (250,250)));
+		shapes.add(new Rectangle (new Point(300,300), 100,100, false));
+		shapes.add(new Circle(new Point (450,300), 50));
+		shapes.add(new Donut (new Point (350,250), 50,30));
 		
+		for (Shape s : shapes) {
+			//System.out.println(s);
+			//g.setColor(Color.blue);
+			//s.draw(g);
+			
+			//s.moveBy(10, 0);
+			//g.setColor(Color.red);
+			//s.draw(g);
+			
+			
+			 //if (s instanceof Circle) {
+				// s.draw(g);
+			// }
+			 if (s instanceof Circle || s instanceof Rectangle ) {
+				 s.draw(g);
+			 }
+			
+		}
 		
+	
+	
 		
 	}
 }
